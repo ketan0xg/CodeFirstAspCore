@@ -14,6 +14,8 @@ namespace CodeFirstAspCore.Models
         [Required, StringLength(20)]
         public string Gender { get; set; } = string.Empty;
 
+        public string City { get; set; } = string.Empty;
+
         [Range(0, 120)]
         public int Age { get; set; }
         public int Standard { get; set; } 
